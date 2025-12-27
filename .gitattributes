@@ -1,0 +1,33 @@
+# Mặc định dùng LF cho tất cả text file
+* text=auto eol=lf
+
+# Ép dùng LF cho các file mã nguồn phổ biến
+*.js     text eol=lf
+*.ts     text eol=lf
+*.jsx    text eol=lf
+*.tsx    text eol=lf
+*.css    text eol=lf
+*.scss   text eol=lf
+*.html   text eol=lf
+*.json   text eol=lf
+*.md     text eol=lf
+*.yml    text eol=lf
+*.yaml   text eol=lf
+*.env    text eol=lf
+*.config.js text eol=lf
+*.eslintrc.js text eol=lf
+*.prettierrc text eol=lf
+*.sh     text eol=lf
+
+# ====== Bảo vệ các file nhị phân khỏi bị thay đổi dòng ======
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.gif    binary
+*.ico    binary
+*.woff   binary
+*.woff2  binary
+*.ttf    binary
+*.eot    binary
+*.mp4    binary
+*.mp3    binary
